@@ -37,4 +37,4 @@ def create_book(new_book: Book):
         csv_dict_writer = csv.DictWriter(csvfile, fieldnames=["book_id", "title", "genre", "author_id"])
         csv_dict_writer.writerow(
             {"book_id": lines, "title": new_book.title, "genre": new_book.genre, "author_id": new_book.author_id})
-        return "Added author successfully"
+        return "Added book successfully"
